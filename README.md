@@ -1,6 +1,8 @@
 # Why Every Variable Is Now data2: The One-Liner
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/kazunokoinobori/makefun-data2-1208/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/kazunokoinobori/makefun-data2-1208/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
 A make.fun entry: a program that writes one line — the funniest explanation an
 AI agent could give for renaming every variable in a codebase to `data2`.
